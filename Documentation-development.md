@@ -4,4 +4,6 @@ To convert the Markdown document to HTML using [DocumentUp](http://documentup.co
     $ curl -X POST --data-urlencode content@combined.md --data name='devlords-org' -d theme=v1 \
     http://documentup.com/compiled > index.html && open index.html
 
+The purpose of the `p(n)-` filename prefix is to keep the document sections in the right order when compiled.
+
 "Releases" will be packaged in HTML and PDF format.
