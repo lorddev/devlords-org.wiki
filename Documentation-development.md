@@ -6,4 +6,4 @@ To convert the Markdown document to HTML using [DocumentUp](http://documentup.co
 
 The purpose of the `p(n)-` filename prefix is to keep the document sections in the right order when compiled.
 
-"Releases" will be packaged in HTML and PDF format.
+"Releases" will be packaged in HTML and PDF format and made available for download on the "Releases" tab of the GitHub repository.
