@@ -1,1 +1,1 @@
-Welcome to the devlords-org wiki!
+The charter documents are written in Markdown format.  "Releases" are packaged in HTML and PDF.  The Wiki contains instructions on how to compile a document for release.
