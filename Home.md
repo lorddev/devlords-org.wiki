@@ -1,1 +1,1 @@
-The charter documents are written in Markdown format.  "Releases" are packaged in HTML and PDF.  The Wiki contains instructions on how to compile a document for release.
+The charter documents are written in Markdown format.  "Releases" are compiled from the Markdown source into HTML and PDF formats. Our wiki contains instructions on how to compile a document for release.
