@@ -1,0 +1,1 @@
+If you'd like to participate in the editing of the org. documentation, feel free to make your pull requests or provide comments on the Issues tab. If you are interested in joining the development team, please send an email with a resume or link to a StackOverflow and GitHub profile to [aaron@lorddesign.net](mailto:aaron@lorddesign.net).
